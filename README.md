@@ -6,6 +6,8 @@ Tredecadia is an open 13 × 28 perennial calendar standard with equal months, st
 
 > **Status: stable `v1.1.0`, with nine stable month-display localization profiles.**
 
+[Official project page](https://stanleyll0yd.github.io/en/research/tredecadia/)
+
 Stable release: [`v1.1.0`](https://github.com/StanleyLl0yd/tredecadia/releases/tag/v1.1.0)  
 Previous stable: [`v1.0.0`](https://github.com/StanleyLl0yd/tredecadia/releases/tag/v1.0.0)  
 Historical RCs: [`v1.1.0-rc.1`](https://github.com/StanleyLl0yd/tredecadia/releases/tag/v1.1.0-rc.1) · [`v1.0.0-rc.2`](https://github.com/StanleyLl0yd/tredecadia/releases/tag/v1.0.0-rc.2) · [`v1.0.0-rc.1`](https://github.com/StanleyLl0yd/tredecadia/releases/tag/v1.0.0-rc.1)
